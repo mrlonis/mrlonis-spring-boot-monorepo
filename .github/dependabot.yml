@@ -17,8 +17,8 @@ updates:
       - "/buildSrc"
       - "/gateway"
       - "/lib-mrlonis-testing"
-      - "lib-mrlonis-types"
-      - "playground"
+      - "/lib-mrlonis-types"
+      - "/playground"
     schedule:
       interval: "monthly"
     allow:
