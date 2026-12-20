@@ -50,5 +50,7 @@ updates:
           - "patch"
           - "minor"
     ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
       - dependency-name: "org.flywaydb:flyway*"
         update-types: ["version-update:semver-major"]
