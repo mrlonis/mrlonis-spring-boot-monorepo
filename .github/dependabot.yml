@@ -10,14 +10,7 @@ updates:
     schedule:
       interval: "daily"
   - package-ecosystem: "gradle" # See documentation for possible values
-    directories:
-      - "/api-genshin-impact"
-      - "/api-honkai-star-rail"
-      - "/buildSrc"
-      - "/gateway"
-      - "/lib-mrlonis-testing"
-      - "/lib-mrlonis-types"
-      - "/playground"
+    directory: "/"
     schedule:
       interval: "daily"
     allow:
@@ -37,3 +30,5 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "org.springframework.boot:spring-boot-gradle-plugin"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
