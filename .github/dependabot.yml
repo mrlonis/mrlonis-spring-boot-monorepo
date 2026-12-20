@@ -9,7 +9,6 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    open-pull-requests-limit: 5
   - package-ecosystem: "gradle" # See documentation for possible values
     directories:
       - "/api-genshin-impact"
