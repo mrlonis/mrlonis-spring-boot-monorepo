@@ -25,32 +25,16 @@ updates:
       - dependency-type: "all"
     open-pull-requests-limit: 5
     groups:
-      production-version-updates:
+      safe-version-updates:
         applies-to: version-updates
-        dependency-type: production
         update-types:
           - "patch"
           - "minor"
-      production-security-updates:
+      safe-security-updates:
         applies-to: security-updates
-        dependency-type: production
-        update-types:
-          - "patch"
-          - "minor"
-      development-version-updates:
-        applies-to: version-updates
-        dependency-type: development
-        update-types:
-          - "patch"
-          - "minor"
-      development-security-updates:
-        applies-to: security-updates
-        dependency-type: development
         update-types:
           - "patch"
           - "minor"
     ignore:
       - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
-      - dependency-name: "org.flywaydb:flyway*"
         update-types: ["version-update:semver-major"]
