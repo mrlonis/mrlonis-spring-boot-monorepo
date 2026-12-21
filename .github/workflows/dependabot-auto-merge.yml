@@ -8,13 +8,8 @@ permissions:
 jobs:
   dependabot-auto-merge:
     runs-on: ubuntu-latest
-    if: github.actor == 'dependabot[bot]'
+    if: github.actor == 'dependabot[bot]' && github.event.pull_request.user.login == 'dependabot[bot]'
     steps:
-      - name: Dependabot metadata
-        id: metadata
-        uses: dependabot/fetch-metadata@v3
-        with:
-          github-token: '${{ secrets.GITHUB_TOKEN }}'
       - name: Generate GitHub App token
         id: app-token
         uses: actions/create-github-app-token@v3
