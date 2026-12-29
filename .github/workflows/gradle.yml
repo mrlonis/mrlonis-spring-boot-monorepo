@@ -98,4 +98,4 @@ jobs:
       # Generates and submits a dependency graph, enabling Dependabot Alerts for all project dependencies.
       # See: https://github.com/gradle/actions/blob/main/dependency-submission/README.md
       - name: Generate and submit dependency graph
-        uses: gradle/actions/dependency-submission@c381562cae49c5de3d32504e16118add09c3caa8
+        uses: gradle/actions/dependency-submission@1c69ac87f9c5ce976ebcc5b7c5d8e7e85dba8d46
